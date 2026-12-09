@@ -28,3 +28,4 @@ Site institucional da WEB.KRIP, estúdio de criação de sites (landing pages, s
 | 08/12/2026 | Repositório tornado público para o Netlify gratuito publicar |
 | 09/12/2026 | Hospedagem trocada da Netlify para o Cloudflare Pages (sem selo); DNS do domínio passou para o Cloudflare |
 | 09/12/2026 | Página /portfolio com cards 3D (notebook + celular); botão "Conheça nosso portfólio" na home, no case Cold Stride, no menu e no rodapé |
+| 09/12/2026 | Cabeçalho: some ao rolar para baixo e volta aos poucos só quando a pessoa sobe (antes voltava sozinho quando a rolagem parava) |
