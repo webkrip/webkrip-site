@@ -23,3 +23,4 @@ Site institucional da WEB.KRIP, estúdio de criação de sites (landing pages, s
 | Data | O que mudou |
 |---|---|
 | 08/12/2026 | Primeira versão publicada a partir do artefato; endereços apontados para webkrip.com.br |
+| 08/12/2026 | Repositório tornado público para o Netlify gratuito publicar |
