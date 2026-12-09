@@ -30,3 +30,4 @@ Site institucional da WEB.KRIP, estúdio de criação de sites (landing pages, s
 | 09/12/2026 | Página /portfolio com cards 3D (notebook + celular); botão "Conheça nosso portfólio" na home, no case Cold Stride, no menu e no rodapé |
 | 09/12/2026 | Cabeçalho: some ao rolar para baixo e volta aos poucos só quando a pessoa sobe (antes voltava sozinho quando a rolagem parava) |
 | 09/12/2026 | Celular: a barra do navegador aparecendo/sumindo não recalcula mais a página (acabou a trepidação ao rolar para cima) |
+| 09/12/2026 | Celular: rolagem nativa (rolagem suave só no computador) e cards sem efeito de hover ao tocar |
