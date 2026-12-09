@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Barbería El Tupé</title>
+<meta name="claude:search" content="Landing page de una barbería de barrio en Madrid, en español. Muestra servicios con precios en euros, horario, ubicación y una agenda online que solo muestra horas libres por barbero, sin reservas duplicadas. Estilo de rótulo de barbería clásica con ilustración de sillón y poste, verde botella y rojo. Proyecto de portafolio de un negocio ficticio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Work+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: barbería de barrio, segura y cercana
+   IDEA el rótulo pintado a mano del escaparate y el ticket de precios colgado junto al espejo
+   PICTURE sillón de barbero clásico frente al espejo, con el poste girando al lado
+   COLOUR verde botella de fondo, blanco hueso, rojo tomate de acento, latón de apoyo
+   TYPE Anton para rótulos + Work Sans para texto
+   LAYOUT portada: título arriba a la izquierda y escena grande abajo a lo ancho; en móvil título, escena, botón */
+:root{color-scheme:light dark;--bg:light-dark(#f6f2ea,#0b1f1a);--ink:light-dark(#14231f,#efe9dc);--green:#0f3b32;--green2:#16503f;--red:#e2412e;--brass:#c9a253;--paper:#fbf8f1;--muted:light-dark(#4b5a55,#b9c2bc);--line:light-dark(#d9d1c2,#24443a);--card:light-dark(#fffdf8,#112a24)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Work Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Anton,Impact,sans-serif;font-weight:400;line-height:1.05;letter-spacing:.005em;text-wrap:balance;margin:0}
+h2{font-size:clamp(32px,5vw,48px)}
+a{color:inherit}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;background:var(--red);color:#fff;font-weight:700;text-decoration:none;border:0;font-size:16px;cursor:pointer;font-family:inherit}
+.btn:hover{background:#c93422}.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--brass);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:5;background:var(--green);color:var(--paper);padding:10px max(5vw,16px)}
+.top .in{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.logo{font-family:Anton,Impact,sans-serif;font-size:24px;text-decoration:none;letter-spacing:.01em}
+.logo span{color:var(--red)}
+.nav{display:flex;gap:20px;flex-wrap:wrap;align-items:center}
+.nav a{text-decoration:none;font-weight:500;padding:10px 0}
+.nav a:hover{color:var(--brass)}
+.nav .btn{min-height:40px;padding:0 16px}
+@media(max-width:700px){.nav a:not(.btn){display:none}}
+</style>
+<header class="top"><div class="in">
+  <a class="logo" href="#inicio">El Tupé<span>.</span></a>
+  <nav class="nav" aria-label="Principal">
+    <a href="#servicios">Servicios</a><a href="#horario">Horario</a><a href="#ubicacion">Dónde estamos</a>
+    <a class="btn" href="#reservar">Reservar</a>
+  </nav>
+</div></header>
+
+<style>
+.hero{background:var(--green);color:var(--paper);padding-bottom:0}
+.hero .in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:24px 48px;align-items:end}
+.hero h1{font-size:clamp(46px,8vw,96px);color:var(--paper)}
+.hero h1 em{font-style:normal;color:var(--brass)}
+.lead{font-size:18px;max-width:34em;color:#d7e2dc;margin:0}
+.facts{display:flex;flex-wrap:wrap;gap:10px 22px;margin:22px 0 0;padding:0;list-style:none;font-weight:500}
+.facts li{white-space:nowrap}
+.facts b{color:var(--brass)}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.ghost{background:transparent;border:2px solid var(--paper);color:var(--paper)}
+.ghost:hover{background:var(--paper);color:var(--green)}
+.scene{grid-column:1/-1;position:relative;height:clamp(260px,38vw,440px);margin-top:12px}
+.scene svg{position:absolute;inset:0;width:100%;height:100%}
+.stripe{animation:pole 2.4s linear infinite}
+@keyframes pole{to{transform:translateY(-48px)}}
+@media(max-width:800px){.hero .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band hero" id="inicio"><div class="in">
+  <div>
+    <h1>Corte clásico, <em>sin prisas</em>, en Malasaña.</h1>
+  </div>
+  <div>
+    <p class="lead">Barbería de barrio desde 2014. Corte, arreglo de barba y afeitado a navaja con toalla caliente. Reserva online en 30 segundos.</p>
+    <ul class="facts"><li><b>Corte</b> desde 18 €</li><li><b>Mar–Sáb</b> 10:00–20:30</li><li><b>C/ del Espíritu Santo</b></li></ul>
+    <div class="ctas"><a class="btn" href="#reservar">Reservar cita</a><a class="btn ghost" href="#servicios">Ver precios</a></div>
+  </div>
+  <div class="scene" aria-hidden="true">
+    <svg viewBox="0 0 1200 440" preserveAspectRatio="xMidYMax slice">
+      <defs>
+        <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16503f"/><stop offset="1" stop-color="#0f3b32"/></linearGradient>
+        <linearGradient id="mir" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#cfe3dc"/><stop offset="1" stop-color="#7fa79a"/></linearGradient>
+        <linearGradient id="leather" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#b8301f"/><stop offset="1" stop-color="#e2412e"/></linearGradient>
+        <linearGradient id="chrome" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8d8f8c"/><stop offset=".5" stop-color="#eceae4"/><stop offset="1" stop-color="#7d7f7b"/></linearGradient>
+        <clipPath id="poleClip"><rect x="1010" y="110" width="44" height="200" rx="22"/></clipPath>
+        <pattern id="tile" width="60" height="60" patternUnits="userSpaceOnUse"><rect width="60" height="60" fill="#efe9dc"/><rect x="30" width="30" height="30" fill="#14231f"/><rect y="30" width="30" height="30" fill="#14231f"/></pattern>
+      </defs>
+      <rect width="1200" height="440" fill="url(#wall)"/>
+      <rect y="0" width="1200" height="300" fill="#16503f" opacity=".35"/>
+      <!-- espejo -->
+      <rect x="380" y="40" width="440" height="250" rx="120" fill="#c9a253"/>
+      <rect x="394" y="54" width="412" height="222" rx="108" fill="url(#mir)"/>
+      <path d="M470 80 L560 80 L450 250 L410 250 Z" fill="#fff" opacity=".25"/>
+      <path d="M600 80 L640 80 L540 250 L500 250 Z" fill="#fff" opacity=".15"/>
+      <!-- repisa -->
+      <rect x="360" y="296" width="480" height="16" rx="4" fill="#c9a253"/>
+      <rect x="360" y="310" width="480" height="8" fill="#000" opacity=".25"/>
+      <g id="bottles">
+        <rect x="420" y="250" width="26" height="46" rx="6" fill="#e2412e"/><rect x="427" y="238" width="12" height="14" fill="#14231f"/>
+        <rect x="462" y="262" width="34" height="34" rx="8" fill="#efe9dc"/><rect x="470" y="254" width="18" height="10" fill="#c9a253"/>
+        <rect x="740" y="244" width="22" height="52" rx="6" fill="#2f7a63"/><rect x="746" y="232" width="10" height="14" fill="#14231f"/>
+      </g>
+      <!-- suelo -->
+      <rect y="360" width="1200" height="80" fill="url(#tile)"/>
+      <rect y="356" width="1200" height="8" fill="#0a2a23"/>
+      <!-- sombra sillón -->
+      <ellipse cx="600" cy="420" rx="190" ry="16" fill="#000" opacity=".35"/>
+      <!-- base sillón -->
+      <path d="M560 340 h80 l14 76 h-108 z" fill="url(#chrome)"/>
+      <ellipse cx="600" cy="418" rx="86" ry="12" fill="url(#chrome)"/>
+      <!-- asiento -->
+      <rect x="470" y="300" width="260" height="56" rx="20" fill="url(#leather)"/>
+      <rect x="470" y="340" width="260" height="16" rx="8" fill="#000" opacity=".2"/>
+      <!-- respaldo -->
+      <rect x="500" y="150" width="200" height="164" rx="34" fill="url(#leather)"/>
+      <rect x="520" y="168" width="160" height="128" rx="24" fill="none" stroke="#fff" stroke-opacity=".25" stroke-width="3"/>
+      <rect x="560" y="118" width="80" height="40" rx="14" fill="url(#leather)"/>
+      <!-- brazos -->
+      <rect x="440" y="272" width="72" height="22" rx="11" fill="url(#chrome)"/>
+      <rect x="688" y="272" width="72" height="22" rx="11" fill="url(#chrome)"/>
+      <rect x="452" y="290" width="12" height="40" fill="#8d8f8c"/><rect x="736" y="290" width="12" height="40" fill="#8d8f8c"/>
+      <!-- reposapiés -->
+      <rect x="550" y="372" width="100" height="10" rx="5" fill="url(#chrome)"/>
+      <!-- poste -->
+      <rect x="1018" y="92" width="28" height="22" rx="6" fill="#c9a253"/>
+      <rect x="1018" y="306" width="28" height="22" rx="6" fill="#c9a253"/>
+      <rect x="1010" y="110" width="44" height="200" rx="22" fill="#fbf8f1"/>
+      <g clip-path="url(#poleClip)"><g class="stripe">
+        <g id="st"><path d="M990 120 l84 -40 v24 l-84 40z" fill="#e2412e"/><path d="M990 144 l84 -40 v8 l-84 40z" fill="#1d4f9a"/></g>
+        <use href="#st" y="48"/><use href="#st" y="96"/><use href="#st" y="144"/><use href="#st" y="192"/><use href="#st" y="240"/>
+      </g></g>
+      <rect x="1014" y="112" width="10" height="196" rx="5" fill="#fff" opacity=".45"/>
+      <rect x="1030" y="328" width="4" height="32" fill="#c9a253"/>
+      <!-- planta -->
+      <rect x="150" y="300" width="70" height="60" rx="8" fill="#c9a253"/>
+      <path d="M185 300 C150 250 120 240 110 200 C150 215 170 250 185 300 Z" fill="#2f7a63"/>
+      <path d="M185 300 C200 240 230 220 260 200 C250 250 215 275 185 300 Z" fill="#3b8f74"/>
+      <path d="M185 300 C180 240 185 200 195 160 C210 210 200 260 185 300 Z" fill="#2f7a63"/>
+    </svg>
+  </div>
+</div></section>
+
+<style>
+.svc .in{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:32px 56px;align-items:start}
+.svc p.note{color:var(--muted);margin:14px 0 0;max-width:26em}
+.ticket{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:8px 24px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;padding:16px 0;border-bottom:1px dashed var(--line)}
+.row:last-child{border-bottom:0}
+.row h3{font-family:"Work Sans",sans-serif;font-weight:700;font-size:18px;letter-spacing:0}
+.row p{margin:0;color:var(--muted);grid-column:1}
+.price{font-family:Anton,Impact,sans-serif;font-size:28px;color:var(--red);white-space:nowrap;grid-row:1/3;grid-column:2;align-self:center}
+.dur{white-space:nowrap}
+@media(max-width:800px){.svc .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band svc" id="servicios"><div class="in">
+  <div>
+    <h2>Servicios y precios</h2>
+    <p class="note">Precios cerrados, IVA incluido. Pagas al terminar, en efectivo, tarjeta o Bizum.</p>
+  </div>
+  <div class="ticket" id="lista"></div>
+</div></section>
+
+<style>
+.how{background:var(--red);color:#fff}
+.how .in{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.how h2{grid-column:1/-1;color:#fff}
+.step{border-top:3px solid rgba(255,255,255,.6);padding-top:14px}
+.step h3{font-size:26px;margin-bottom:6px}
+.step p{margin:0}
+@media(max-width:700px){.how .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band how"><div class="in">
+  <h2>Reservar es así de fácil</h2>
+  <div class="step"><h3>Elige servicio</h3><p>Corte, barba o el combo completo. Abajo ves la duración de cada uno.</p></div>
+  <div class="step"><h3>Escoge barbero y hora</h3><p>De martes a sábado. Las horas ocupadas aparecen tachadas.</p></div>
+  <div class="step"><h3>Listo, hueco bloqueado</h3><p>Solo ves horas libres, así que nunca hay dos citas a la vez. Si quieres, te mandamos recordatorio por WhatsApp.</p></div>
+</div></section>
+
+<style>
+.book .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 56px;align-items:start}
+form{display:grid;gap:16px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+label{display:grid;gap:6px;font-weight:500}
+input,select{font:16px "Work Sans",sans-serif;min-height:48px;padding:0 14px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.chk{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:14px;color:var(--muted)}
+.chk input{width:22px;min-height:22px;margin-top:2px;flex:none}
+.err{color:var(--red);font-weight:500;margin:0;min-height:1.4em}
+.out{display:none;background:var(--green);color:var(--paper);border-radius:14px;padding:20px;margin-top:16px}
+.out.on{display:block}
+.out pre{white-space:pre-wrap;font:15px/1.5 "Work Sans",sans-serif;margin:8px 0 14px}
+.book .side p{color:var(--muted);max-width:30em}
+fieldset{border:0;margin:0;padding:0;display:grid;gap:8px}
+legend{font-weight:500;padding:0;margin-bottom:8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button,.slots button{font:500 15px "Work Sans",sans-serif;min-height:44px;padding:0 14px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;white-space:nowrap}
+.chips button[aria-pressed=true],.slots button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:var(--paper)}
+:root[data-theme=dark] .chips button[aria-pressed=true],:root[data-theme=dark] .slots button[aria-pressed=true]{background:var(--brass);border-color:var(--brass);color:#14231f}
+.days button{display:grid;place-items:center;line-height:1.15;padding:6px 12px}
+.days small{font-size:13px;font-weight:400;opacity:.8}
+.slots{display:grid;grid-template-columns:repeat(auto-fill,minmax(76px,1fr));gap:8px}
+.slots button:disabled{opacity:.45;text-decoration:line-through;cursor:not-allowed}
+.slots p{grid-column:1/-1;margin:0;color:var(--muted)}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-top:24px}
+.panel h3{font-family:"Work Sans",sans-serif;font-weight:700;font-size:17px;margin-bottom:10px}
+.ag{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;font-size:15px}
+.ag b{grid-column:1/-1;margin-top:8px}
+.ag span:nth-child(odd){font-variant-numeric:tabular-nums;white-space:nowrap}
+.ag .mine{color:var(--red);font-weight:700}
+.ag .old{color:var(--muted)}
+.demo{font-size:13px!important;margin:12px 0 0}
+.out .ghost{border-color:var(--paper)}
+.wa{font-size:20px;font-weight:700;white-space:nowrap}
+@media(max-width:800px){.book .in{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:420px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band book" id="reservar"><div class="in">
+  <div class="side">
+    <h2>Pide tu cita</h2>
+    <p>Solo ves las horas que de verdad están libres. Cuando reservas, el hueco se bloquea al momento y nadie más puede cogerlo.</p>
+    <p>¿Prefieres llamar o escribir directamente?<br><span class="wa">+34 600 000 000</span></p>
+    <div class="panel">
+      <h3>Agenda del día · <span id="pday"></span></h3>
+      <div id="agenda"></div>
+      <p class="demo">Vista que ve el barbero. Las citas grises son de ejemplo.</p>
+    </div>
+  </div>
+  <div>
+    <form id="f" novalidate>
+      <label for="servicio">Servicio<select id="servicio" name="servicio"></select></label>
+      <fieldset><legend>Barbero</legend><div class="chips" id="barb"></div></fieldset>
+      <fieldset><legend>Día</legend><div class="chips days" id="days"></div></fieldset>
+      <fieldset><legend>Hora libre</legend><div class="slots" id="slots"></div></fieldset>
+      <label for="nombre">Nombre<input id="nombre" name="nombre" autocomplete="given-name" placeholder="Tu nombre"></label>
+      <label for="tel">Móvil<input id="tel" name="tel" type="tel" autocomplete="tel" placeholder="600 123 456"></label>
+      <label class="chk" for="priv"><input id="priv" type="checkbox"> <span>He leído la <a href="#legal">política de privacidad</a> y acepto que usen mis datos solo para gestionar la cita.</span></label>
+      <p class="err" id="err" role="alert"></p>
+      <button class="btn" type="submit" id="go">Confirmar reserva</button>
+    </form>
+    <div class="out" id="out" aria-live="polite">
+      <strong>¡Reserva confirmada!</strong>
+      <pre id="msg"></pre>
+      <div class="ctas"><a class="btn" id="walink" href="#" target="_blank" rel="noopener">Aviso por WhatsApp</a><button class="btn ghost" type="button" id="cancel">Cancelar cita</button></div>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.info{background:var(--green);color:var(--paper)}
+.info .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 56px}
+.info h2{color:var(--paper);margin-bottom:18px}
+.hours{list-style:none;padding:0;margin:0}
+.hours li{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.15)}
+.hours li span:last-child{white-space:nowrap;font-variant-numeric:tabular-nums}
+.hours li.today{color:var(--brass);font-weight:700}
+.hours li.off span:last-child{opacity:.6}
+.map{position:relative;border-radius:14px;overflow:hidden;background:#16503f;height:240px;margin-bottom:16px}
+.map svg{position:absolute;inset:0;width:100%;height:100%}
+.info p{margin:0 0 6px}
+@media(max-width:800px){.info .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band info"><div class="in">
+  <div id="horario">
+    <h2>Horario</h2>
+    <ul class="hours" id="hours"></ul>
+  </div>
+  <div id="ubicacion">
+    <h2>Dónde estamos</h2>
+    <div class="map" aria-hidden="true">
+      <svg viewBox="0 0 600 240" preserveAspectRatio="xMidYMid slice">
+        <rect width="600" height="240" fill="#16503f"/>
+        <g stroke="#0f3b32" stroke-width="18" stroke-linecap="round">
+          <path d="M-20 70 L620 110"/><path d="M-20 190 L620 160"/><path d="M180 -20 L240 260"/><path d="M420 -20 L380 260"/>
+        </g>
+        <g fill="#d7e2dc" font-family="Work Sans, sans-serif" font-size="13">
+          <text x="20" y="58">C/ del Espíritu Santo</text><text x="440" y="198">C/ de la Palma</text>
+        </g>
+        <circle cx="310" cy="100" r="34" fill="#e2412e" opacity=".25"/>
+        <path d="M310 70 c-16 0 -26 12 -26 26 c0 20 26 40 26 40 s26 -20 26 -40 c0 -14 -10 -26 -26 -26z" fill="#e2412e"/>
+        <circle cx="310" cy="96" r="9" fill="#fbf8f1"/>
+      </svg>
+    </div>
+    <p><strong>C/ del Espíritu Santo, 00 · 28004 Madrid</strong></p>
+    <p>Metro Tribunal (L1, L10) o Noviciado (L2), a 4 minutos andando.</p>
+  </div>
+</div></section>
+
+<style>
+.faq .in{max-width:860px}
+.faq h2{margin-bottom:12px}
+details{border-bottom:1px solid var(--line);padding:6px 0}
+summary{cursor:pointer;font-weight:700;font-size:18px;padding:12px 0;min-height:44px;list-style-position:outside}
+details p{margin:0 0 14px;color:var(--muted)}
+</style>
+<section class="band faq"><div class="in">
+  <h2>Preguntas frecuentes</h2>
+  <details><summary>¿Atendéis sin cita?</summary><p>Sí, si hay hueco. Con cita no esperas, así que te recomendamos reservar, sobre todo los sábados.</p></details>
+  <details><summary>¿Qué pasa si llego tarde?</summary><p>Te esperamos hasta 10 minutos. Si es más, intentamos encajarte o te movemos a la siguiente hora libre.</p></details>
+  <details><summary>¿Cortáis a niños?</summary><p>Claro. El corte infantil (hasta 12 años) cuesta 14 €.</p></details>
+  <details><summary>¿Vendéis productos?</summary><p>Tenemos ceras, aceites de barba y champús que usamos en el sillón. Pregunta y te aconsejamos.</p></details>
+</div></section>
+
+<style>
+.foot{background:#0a2a23;color:#c9d4ce;font-size:15px}
+.foot .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px}
+.foot nav{display:flex;flex-wrap:wrap;gap:8px 20px}
+.foot a{text-decoration:underline;text-underline-offset:3px}
+.sample{margin:14px 0 0;font-size:13px;opacity:.75;width:100%}
+.legal{max-width:860px}
+.legal h3{font-family:"Work Sans",sans-serif;font-weight:700;font-size:17px;margin:18px 0 6px}
+.legal p{color:var(--muted);margin:0}
+</style>
+<section class="band legal" id="legal"><div class="in">
+  <h2>Información legal</h2>
+  <h3>Aviso legal</h3>
+  <p>Titular: Barbería El Tupé S.L., NIF B00000000, C/ del Espíritu Santo, 00, 28004 Madrid. Contacto: hola@eltupe.es.</p>
+  <h3>Política de privacidad</h3>
+  <p>Usamos tu nombre, servicio y fecha solo para gestionar tu cita por WhatsApp. No cedemos datos a terceros. Puedes pedir acceso, rectificación o supresión escribiendo a hola@eltupe.es, y reclamar ante la AEPD.</p>
+  <h3>Cookies</h3>
+  <p>Esta web solo usa cookies técnicas necesarias para funcionar. No usamos cookies de analítica ni de publicidad.</p>
+</div></section>
+
+<footer class="band foot"><div class="in">
+  <div><strong style="font-family:Anton,Impact,sans-serif;font-size:22px;color:#fbf8f1">El Tupé.</strong><br>Barbería en Malasaña, Madrid</div>
+  <nav aria-label="Legal"><a href="#legal">Aviso legal</a><a href="#legal">Privacidad</a><a href="#legal">Cookies</a></nav>
+  <p class="sample">Negocio ficticio. Proyecto de portafolio diseñado y desarrollado por Deleu.</p>
+</div></footer>
+
+<script>
+{
+const S=[
+ {n:"Corte de pelo",d:"Lavado, corte a tijera o máquina y peinado.",m:30,p:18},
+ {n:"Arreglo de barba",d:"Perfilado, rebaje y aceite hidratante.",m:20,p:12},
+ {n:"Corte + barba",d:"El combo completo, el más pedido.",m:50,p:27},
+ {n:"Afeitado clásico a navaja",d:"Toalla caliente, espuma a brocha y bálsamo.",m:40,p:22},
+ {n:"Corte infantil",d:"Hasta 12 años.",m:25,p:14}
+];
+const H=[["Lunes",null],["Martes","10:00–20:30"],["Miércoles","10:00–20:30"],["Jueves","10:00–20:30"],["Viernes","10:00–21:00"],["Sábado","09:30–15:00"],["Domingo",null]];
+const $=id=>document.getElementById(id);
+$("lista").innerHTML=S.map(s=>`<div class="row"><h3>${s.n}</h3><span class="price">${s.p} €</span><p>${s.d} <span class="dur">· ${s.m} min</span></p></div>`).join("");
+$("servicio").innerHTML=S.map((s,i)=>`<option value="${i}">${s.n} · ${s.p} €</option>`).join("");
+const today=(new Date().getDay()+6)%7;
+$("hours").innerHTML=H.map((h,i)=>`<li class="${i===today?"today":""} ${h[1]?"":"off"}"><span>${h[0]}${i===today?" (hoy)":""}</span><span>${h[1]||"Cerrado"}</span></li>`).join("");
+const pad=n=>String(n).padStart(2,"0");
+const hm=t=>`${pad(t/60|0)}:${pad(t%60)}`;
+const iso=x=>`${x.getFullYear()}-${pad(x.getMonth()+1)}-${pad(x.getDate())}`;
+const OPEN={2:[600,1230],3:[600,1230],4:[600,1230],5:[600,1260],6:[570,900]};
+const B=["Carlos","Javi"];
+/* días abiertos: los próximos 6 */
+const DAYS=[];{const x=new Date();x.setHours(0,0,0,0);while(DAYS.length<6){if(OPEN[x.getDay()])DAYS.push(new Date(x));x.setDate(x.getDate()+1)}}
+/* citas de ejemplo, fijas por día y barbero */
+let seed=7;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
+const NAMES=["Álvaro","Marcos","Dani","Pablo","Sergio","Luis","Hugo","Iván","Adrián","Rubén"];
+const ex=[];
+DAYS.forEach(dt=>{const [o,c]=OPEN[dt.getDay()];B.forEach(b=>{for(let t=o;t<c-30;){if(rnd()<.45){const s=S[rnd()*S.length|0];if(t+s.m<=c)ex.push({b,d:iso(dt),s:t,e:t+s.m,n:NAMES[rnd()*NAMES.length|0],sv:s.n,demo:1});t+=s.m+15}else t+=30}})});
+let mine=[];try{mine=JSON.parse(localStorage.getItem("tupe-citas")||"[]").filter(c=>DAYS.some(d=>iso(d)===c.d))}catch(e){}
+const all=()=>ex.concat(mine);
+const save=()=>{try{localStorage.setItem("tupe-citas",JSON.stringify(mine))}catch(e){}};
+/* regla anticolisión: un barbero no puede tener dos citas que se pisen */
+const free=(b,d,s,e)=>!all().some(c=>c.b===b&&c.d===d&&s<c.e&&e>c.s);
+const st={sv:2,b:"any",d:iso(DAYS[0]),t:null};
+const svc=()=>S[st.sv];
+function whoFree(s,e){const list=st.b==="any"?B:[st.b];return list.find(b=>free(b,st.d,s,e))}
+function drawChips(){
+  $("barb").innerHTML=[["any","Sin preferencia"],...B.map(b=>[b,b])].map(([v,l])=>`<button type="button" data-b="${v}" aria-pressed="${st.b===v}">${l}</button>`).join("");
+  $("days").innerHTML=DAYS.map(dt=>{const v=iso(dt);return `<button type="button" data-d="${v}" aria-pressed="${st.d===v}">${dt.toLocaleDateString("es-ES",{weekday:"short"})}<small>${dt.getDate()} ${dt.toLocaleDateString("es-ES",{month:"short"})}</small></button>`}).join("");
+}
+function drawSlots(){
+  const [y,m,dd]=st.d.split("-").map(Number),dt=new Date(y,m-1,dd),[o,c]=OPEN[dt.getDay()],now=new Date(),isToday=iso(now)===st.d,nowM=now.getHours()*60+now.getMinutes();
+  const out=[];
+  for(let t=o;t+svc().m<=c;t+=15){if(isToday&&t<=nowM+30)continue;out.push({t,ok:!!whoFree(t,t+svc().m)})}
+  if(st.t!==null&&!out.some(x=>x.t===st.t&&x.ok))st.t=null;
+  const n=out.filter(x=>x.ok).length;
+  $("slots").innerHTML=out.length&&n?out.map(x=>`<button type="button" data-t="${x.t}" ${x.ok?"":"disabled aria-label='"+hm(x.t)+" ocupado'"} aria-pressed="${st.t===x.t}">${hm(x.t)}</button>`).join(""):`<p>No quedan huecos este día para ${svc().n.toLowerCase()}. Prueba otro día u otro barbero.</p>`;
+}
+function drawAgenda(){
+  const [y,m,dd]=st.d.split("-").map(Number);
+  $("pday").textContent=new Date(y,m-1,dd).toLocaleDateString("es-ES",{weekday:"long",day:"numeric",month:"long"});
+  $("agenda").innerHTML=`<div class="ag">`+B.map(b=>{const l=all().filter(c=>c.b===b&&c.d===st.d).sort((p,q)=>p.s-q.s);
+    const esc=s=>String(s).replace(/[&<>"']/g,ch=>"&#"+ch.charCodeAt(0)+";");
+    return `<b>${b}</b>`+(l.length?l.map(c=>`<span class="${c.demo?"old":"mine"}">${hm(c.s)}–${hm(c.e)}</span><span class="${c.demo?"old":"mine"}">${esc(c.n)} · ${c.sv}</span>`).join(""):`<span></span><span class="old">Sin citas</span>`)}).join("")+`</div>`;
+}
+const draw=()=>{drawChips();drawSlots();drawAgenda()};
+$("servicio").value=st.sv;
+$("servicio").addEventListener("change",e=>{st.sv=+e.target.value;drawSlots()});
+$("barb").addEventListener("click",e=>{const x=e.target.closest("button");if(x){st.b=x.dataset.b;draw()}});
+$("days").addEventListener("click",e=>{const x=e.target.closest("button");if(x){st.d=x.dataset.d;st.t=null;draw()}});
+$("slots").addEventListener("click",e=>{const x=e.target.closest("button");if(x&&!x.disabled){st.t=+x.dataset.t;drawSlots()}});
+let last=null;
+$("f").addEventListener("submit",e=>{
+  e.preventDefault();
+  const nombre=$("nombre").value.trim(),tel=$("tel").value.replace(/\D/g,""),err=$("err");
+  if(st.t===null){err.textContent="Elige una hora libre.";return}
+  if(!nombre){err.textContent="Escribe tu nombre.";$("nombre").focus();return}
+  if(tel.length<9){err.textContent="Escribe un móvil válido (9 cifras).";$("tel").focus();return}
+  if(!$("priv").checked){err.textContent="Acepta la política de privacidad para continuar.";return}
+  const s=svc(),b=whoFree(st.t,st.t+s.m);
+  /* doble comprobación justo antes de guardar: si alguien cogió el hueco, no se reserva */
+  if(!b){err.textContent="Ese hueco se acaba de ocupar. Elige otra hora.";st.t=null;draw();return}
+  err.textContent="";
+  last={b,d:st.d,s:st.t,e:st.t+s.m,n:nombre,sv:s.n,id:Date.now()};
+  mine.push(last);save();
+  const [y,m,dd]=st.d.split("-").map(Number);
+  const fecha=new Date(y,m-1,dd).toLocaleDateString("es-ES",{weekday:"long",day:"numeric",month:"long"});
+  const txt=`${nombre}, tu cita está reservada: ${s.n.toLowerCase()} con ${b}, el ${fecha} a las ${hm(st.t)} (${s.p} €). Barbería El Tupé, C/ del Espíritu Santo.`;
+  $("msg").textContent=txt;
+  $("walink").href="https://wa.me/34600000000?text="+encodeURIComponent("Hola, acabo de reservar: "+s.n.toLowerCase()+" con "+b+", "+fecha+" a las "+hm(st.t)+". Nombre: "+nombre);
+  $("out").classList.add("on");
+  st.t=null;draw();
+});
+$("cancel").addEventListener("click",()=>{if(!last)return;mine=mine.filter(c=>c.id!==last.id);save();last=null;$("out").classList.remove("on");draw()});
+draw();
+}
+</script>
+</body>
+</html>

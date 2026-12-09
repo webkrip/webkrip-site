@@ -14,7 +14,9 @@ Site institucional da WEB.KRIP, estúdio de criação de sites (landing pages, s
 ## Arquivos
 
 - `index.html`: entrada da página
-- `assets/`: código já compilado (JS e CSS), fontes e imagens do case Cold Stride
+- `assets/`: código já compilado (JS e CSS), fontes e imagens do case Cold Stride. O JS da home foi editado direto no arquivo compilado e renomeado para `index-DxSyMJdV-p1.js`, para ninguém ficar com a versão antiga em cache
+- `portfolio/`: página de portfólio (webkrip.com.br/portfolio). Os projetos ficam na lista `PROJETOS` dentro do `index.html`; prints em `portfolio/img/` (`nome-desktop.webp`, `nome-celular.webp`, `nome-fundo.webp`)
+- `portfolio/el-tupe/`: cópia da demo Barbería El Tupé (projeto conceito), para ter link ao vivo; a original fica no repositório `webkrip/barberia-eltupe-madrid`
 - `og-image.png`: imagem de compartilhamento (WhatsApp, Instagram etc.)
 - `netlify.toml`: sobra da primeira hospedagem (Netlify), não é usado pelo Cloudflare
 
@@ -25,3 +27,4 @@ Site institucional da WEB.KRIP, estúdio de criação de sites (landing pages, s
 | 08/12/2026 | Primeira versão publicada a partir do artefato; endereços apontados para webkrip.com.br |
 | 08/12/2026 | Repositório tornado público para o Netlify gratuito publicar |
 | 09/12/2026 | Hospedagem trocada da Netlify para o Cloudflare Pages (sem selo); DNS do domínio passou para o Cloudflare |
+| 09/12/2026 | Página /portfolio com cards 3D (notebook + celular); botão "Conheça nosso portfólio" na home, no case Cold Stride, no menu e no rodapé |
