@@ -314,7 +314,7 @@ function mockups(p){
       <div class="laptop"><div class="lid"><div class="screen"><div class="skel"><i class="s1"></i><i class="s2"></i><i class="s3"></i><i class="s4"></i><i class="s5"></i></div><span class="skel-tag">Em produção</span></div></div><div class="base"></div></div>
       <div class="phone"><div class="p-screen"><div class="skel p"><i class="s2"></i><i class="s3"></i><i class="s4"></i><i class="s5"></i></div></div><span class="notch"></span></div>`;
   }
-  const d = `img/${p.img}-desktop.webp`, m = `img/${p.img}-celular.webp`;
+  const d = `img/${p.img}-desktop.webp?v=1`, m = `img/${p.img}-celular.webp?v=1`;
   return `
     <div class="laptop"><div class="lid"><div class="screen"><img src="${d}" alt="Capa do site ${p.nome} no computador" decoding="async"></div></div><div class="base"></div></div>
     <div class="phone"><div class="p-screen"><img src="${m}" alt="Capa do site ${p.nome} no celular" decoding="async"></div><span class="notch"></span></div>`;
@@ -325,7 +325,7 @@ function card(p,i){
   const externo = /^https?:/.test(p.url);
   const tagStage = temLink ? "a" : "div";
   const attrs = temLink ? `href="${p.url}" ${externo?'target="_blank" rel="noopener"':''} aria-label="Abrir o site ${p.nome}"` : `aria-label="${p.nome}, em produção"`;
-  const bg = p.img ? `style="background-image:url(img/${p.img}-fundo.webp)"` : "";
+  const bg = p.img ? `style="background-image:url(img/${p.img}-fundo.webp?v=1)"` : "";
   const badgeClass = p.status==="client"?"client":p.status==="soon"?"soon":"";
   return `
   <article class="card" data-s="${p.status}" style="transition-delay:${(i%2)*120}ms">
