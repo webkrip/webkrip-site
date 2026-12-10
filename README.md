@@ -31,3 +31,4 @@ Site institucional da WEB.KRIP, estúdio de criação de sites (landing pages, s
 | 09/12/2026 | Cabeçalho: some ao rolar para baixo e volta aos poucos só quando a pessoa sobe (antes voltava sozinho quando a rolagem parava) |
 | 09/12/2026 | Celular: a barra do navegador aparecendo/sumindo não recalcula mais a página (acabou a trepidação ao rolar para cima) |
 | 09/12/2026 | Celular: rolagem nativa (rolagem suave só no computador) e cards sem efeito de hover ao tocar |
+| 09/12/2026 | Portfólio: entrou o case Cold Stride (projeto conceito, cold-stride.pages.dev); link do case na home trocado da Netlify para o Cloudflare Pages |
